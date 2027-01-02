@@ -1,5 +1,7 @@
 # Four conjectures on rhythmic canons modulo 2, in Lean 4
 
+The proofs and the code were produced with AI agents (Claude) and checked by Lean. No mathematician has reviewed them.
+
 Lean 4 proofs of the four conjectures that close chapter 7 of Hélianthe Caure's PhD thesis
 *Canons rythmiques et pavages modulaires* (Université Pierre et Marie Curie, 2016,
 [HAL tel-01338353](https://theses.hal.science/tel-01338353)): Conjectures 7.4.11, 7.4.12, 7.4.16
@@ -243,10 +245,9 @@ The full argument, readable without Lean, is in [PROOF.md](PROOF.md).
 
 Every final theorem depends only on the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
-The proofs and the code were produced with AI agents (Claude) and checked by Lean. No
-mathematician has reviewed them. Lean guarantees that the formal statements are proved; whether
-they say what the thesis means is for the reader to judge. The definitions are short, and the
-question of the width of the table shows that this judgement matters.
+Lean guarantees that the formal statements are proved; whether they say what the thesis means is for
+the reader to judge. The definitions are short, and the question of the width of the table shows
+that this judgement matters.
 
 ## Checking it yourself
 
